@@ -1,15 +1,5 @@
-<h1 align="center">Hi 👋, I'm SUKESH</h1>
-
-<h3 align="center">
-A Passionate Software Developer from India 🇮🇳
-</h3>
-
 <p align="center">
-  <img
-    src="https://camo.githubusercontent.com/d972b3fdd96f5bcda3cb22db4be78c78db577b6a4aa58d779523cc1f598f1e8d/68747470733a2f2f63646e2e6472696262626c652e636f6d2f75736572732f3733303730332f73637265656e73686f74732f363538313234332f6176656e746f2e676966"
-    width="400"
-    alt="Coding"
-  />
+  <img src="assets/banner.gif" width="100%" alt="Hi, I'm SUKESH - A Passionate Software Developer from India" />
 </p>
 
 <p align="center">

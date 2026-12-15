@@ -1,7 +1,8 @@
+import base64
 import json
 import os
 import urllib.request
-from datetime import datetime, timezone, timedelta
+from datetime import datetime, timezone
 
 USERNAME = os.environ.get("LEETCODE_USERNAME", "sukesh-2006")
 OUT_DIR = os.path.join(os.path.dirname(os.path.dirname(os.path.dirname(__file__))), "assets", "leetcode")
@@ -30,6 +31,7 @@ query getUserProfile($username: String!) {
     badges {
       id
       displayName
+      icon
     }
   }
   userContestRanking(username: $username) {
@@ -96,16 +98,7 @@ def fetch_leetcode_data(username: str) -> dict:
     res = _graphql(QUERY, username)
     if not res.get("data", {}).get("matchedUser"):
         raise RuntimeError(f"LeetCode GraphQL error: {res.get('errors')}")
-    data = res["data"]
-
-    session_set = bool(os.environ.get("LEETCODE_SESSION", "").strip())
-    print(f"LEETCODE_SESSION configured: {session_set}")
-    cal_res = _graphql(CALENDAR_QUERY, username)
-    if cal_res.get("errors"):
-        print(f"Calendar query warning: {cal_res['errors']}")
-    cal = ((cal_res.get("data") or {}).get("matchedUser") or {}).get("userCalendar")
-    data["matchedUser"]["userCalendar"] = cal or {}
-    return data
+    return res["data"]
 
 
 def esc(text: str) -> str:
@@ -215,6 +208,23 @@ def build_contest_svg(data: dict) -> str:
 '''
 
 
+def fetch_badge_data_uri(icon_url: str) -> str:
+    if not icon_url:
+        return ""
+    if icon_url.startswith("/"):
+        icon_url = "https://leetcode.com" + icon_url
+    try:
+        req = urllib.request.Request(icon_url, headers={"User-Agent": "Mozilla/5.0"})
+        with urllib.request.urlopen(req, timeout=15) as r:
+            raw = r.read()
+        mime = "image/svg+xml" if icon_url.lower().endswith(".svg") else "image/png"
+        b64 = base64.b64encode(raw).decode("ascii")
+        return f"data:{mime};base64,{b64}"
+    except Exception as e:
+        print(f"Badge icon fetch warning: {e}")
+        return ""
+
+
 def build_stats_svg(data: dict) -> str:
     user = data["matchedUser"]
     totals = {q["difficulty"]: q["count"] for q in data["allQuestionsCount"]}
@@ -235,62 +245,19 @@ def build_stats_svg(data: dict) -> str:
     badges = user.get("badges") or []
     badge_count = len(badges)
     recent_badge = badges[0]["displayName"] if badges else "None"
-
-    cal = user.get("userCalendar") or {}
-    streak = cal.get("streak") or 0
-    active_days = cal.get("totalActiveDays") or 0
-    sub_cal = json.loads(cal.get("submissionCalendar") or "{}")
-
-    # Convert unix timestamps (UTC day) to date -> count
-    day_counts = {}
-    for ts_str, cnt in sub_cal.items():
-        dt = datetime.fromtimestamp(int(ts_str), tz=timezone.utc).date()
-        day_counts[dt] = day_counts.get(dt, 0) + cnt
-
-    today = datetime.now(timezone.utc).date()
-    start_day = today - timedelta(days=364)
-    # Align start_day back to Sunday for clean 7-row grid
-    start_sunday = start_day - timedelta(days=(start_day.weekday() + 1) % 7)
-    total_subs_year = sum(cnt for dt, cnt in day_counts.items() if dt >= start_day)
-
-    heatmap_rects = []
-    month_labels = []
-    last_month = None
-    col = 0
-    cur = start_sunday
-    while cur <= today:
-        for row in range(7):
-            d = cur + timedelta(days=row)
-            if d > today:
-                break
-            if row == 0 and d.month != last_month and col < 51:
-                month_labels.append(
-                    f'<text x="{28 + col * 14.8:.1f}" y="318" font-family="Segoe UI, Arial, sans-serif" font-size="10" fill="#9CA3AF">{d.strftime("%b")}</text>'
-                )
-                last_month = d.month
-            cnt = day_counts.get(d, 0)
-            if cnt == 0:
-                fill = "#2D2D2D"
-            elif cnt <= 2:
-                fill = "#0E4429"
-            elif cnt <= 5:
-                fill = "#006D32"
-            elif cnt <= 9:
-                fill = "#26A641"
-            else:
-                fill = "#39D353"
-            x = 28 + col * 14.8
-            y = 205 + row * 14
-            heatmap_rects.append(f'<rect x="{x:.1f}" y="{y}" width="11" height="11" rx="2.2" fill="{fill}"/>')
-        cur += timedelta(days=7)
-        col += 1
+    badge_icon_uri = fetch_badge_data_uri(badges[0].get("icon", "")) if badges else ""
+    badge_img_tag = (
+        f'<image href="{badge_icon_uri}" x="210" y="2" width="96" height="96" preserveAspectRatio="xMidYMid meet"/>'
+        if badge_icon_uri
+        else ""
+    )
 
     # Progress bar widths (max 210)
     def bar_w(s, t):
         return max(4.0, 210.0 * (s / t))
 
-    return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 336" width="840" height="336">
-  <rect x="1" y="1" width="838" height="334" rx="14" fill="#1A1A1A" stroke="#2D2D2D" stroke-width="1.5"/>
+    return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 184" width="840" height="184">
+  <rect x="1" y="1" width="838" height="182" rx="14" fill="#1A1A1A" stroke="#2D2D2D" stroke-width="1.5"/>
 
   <!-- Solved Ring -->
   <g transform="translate(105, 92)">
@@ -320,24 +287,15 @@ def build_stats_svg(data: dict) -> str:
     <rect x="0" y="97" width="{bar_w(hard_s, hard_t):.1f}" height="7" rx="3.5" fill="#FF375F"/>
   </g>
 
-  <!-- Divider & Badges / Streak Summary -->
-  <line x1="445" y1="28" x2="445" y2="152" stroke="#2D2D2D" stroke-width="1.5"/>
+  <!-- Divider & Badges Summary -->
+  <line x1="445" y1="28" x2="445" y2="156" stroke="#2D2D2D" stroke-width="1.5"/>
   <g transform="translate(475, 42)">
     <text x="0" y="10" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#9CA3AF">Badges Earned</text>
     <text x="0" y="38" font-family="Segoe UI, Arial, sans-serif" font-size="26" font-weight="bold" fill="#FFFFFF">{badge_count}</text>
     <text x="0" y="64" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#9CA3AF">Most Recent Badge</text>
     <text x="0" y="86" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="600" fill="#38BDF8">{esc(recent_badge)}</text>
+    {badge_img_tag}
   </g>
-
-  <line x1="28" y1="168" x2="812" y2="168" stroke="#2D2D2D" stroke-width="1"/>
-
-  <!-- Heatmap Header -->
-  <text x="28" y="192" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="bold" fill="#FFFFFF">{total_subs_year:,} <tspan font-weight="normal" font-size="12" fill="#9CA3AF">submissions in the past one year</tspan></text>
-  <text x="812" y="192" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#9CA3AF">Total active days: <tspan fill="#FFFFFF" font-weight="600">{active_days}</tspan>  •  Max streak: <tspan fill="#FFFFFF" font-weight="600">{streak}</tspan></text>
-
-  <!-- 1-Year Submission Heatmap -->
-  {"".join(heatmap_rects)}
-  {"".join(month_labels)}
 </svg>
 '''
 
