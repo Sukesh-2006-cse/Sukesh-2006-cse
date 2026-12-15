@@ -72,11 +72,16 @@ def _graphql(query: str, username: str) -> dict:
     headers = {
         "Content-Type": "application/json",
         "User-Agent": "Mozilla/5.0",
+        "Origin": "https://leetcode.com",
         "Referer": f"https://leetcode.com/u/{username}/",
     }
     session = os.environ.get("LEETCODE_SESSION", "").strip()
     if session:
         headers["Cookie"] = f"LEETCODE_SESSION={session}"
+    csrf = os.environ.get("LEETCODE_CSRF", "").strip()
+    if csrf:
+        headers["x-csrftoken"] = csrf
+        headers["Cookie"] = headers.get("Cookie", "") + f"; csrftoken={csrf}"
     req = urllib.request.Request(
         GRAPHQL_URL,
         data=payload,
@@ -93,7 +98,11 @@ def fetch_leetcode_data(username: str) -> dict:
         raise RuntimeError(f"LeetCode GraphQL error: {res.get('errors')}")
     data = res["data"]
 
+    session_set = bool(os.environ.get("LEETCODE_SESSION", "").strip())
+    print(f"LEETCODE_SESSION configured: {session_set}")
     cal_res = _graphql(CALENDAR_QUERY, username)
+    if cal_res.get("errors"):
+        print(f"Calendar query warning: {cal_res['errors']}")
     cal = ((cal_res.get("data") or {}).get("matchedUser") or {}).get("userCalendar")
     data["matchedUser"]["userCalendar"] = cal or {}
     return data
