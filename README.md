@@ -12,7 +12,7 @@
 
 <p align="center">
   <a href="mailto:sukeshm.cse2024@citchennai.net" target="_blank"><img src="https://img.shields.io/badge/Email-sukeshm.cse2024%40citchennai.net-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://github.com/sukesh-2006-cse" target="_blank"><img src="https://img.shields.io/badge/GitHub-sukesh--2006--cse-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="https://www.linkedin.com/in/sukesh-m-087320328/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-Sukesh%20M-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 </p>
 
 ---
