@@ -1,8 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
-  
-  <circle cx="32" cy="32" r="30" fill="#1C3C3C" stroke="rgba(255,255,255,0.14)" stroke-width="2"/>
-  <path d="M22 22 L42 22 L32 42 Z" fill="none" stroke="#38BDF8" stroke-width="2.5" stroke-linejoin="round"/>
-  <circle cx="22" cy="22" r="5" fill="#4ADE80"/>
-  <circle cx="42" cy="22" r="5" fill="#38BDF8"/>
-  <circle cx="32" cy="42" r="5" fill="#FACC15"/>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 64 64" width="64" height="64">
+  <circle cx="32" cy="32" r="30" fill="#1C3C3C" stroke="rgba(255,255,255,0.16)" stroke-width="2"/>
+  <svg x="14" y="14" width="36" height="36" viewBox="0 0 24 24" fill="#FFFFFF">
+    <title>LangGraph</title><path d="M5 19H10A5 5 0 115 14ZM19 14A5 5 0 1114 19H19ZM10 5A5 5 0 105 10V5ZM19 5V10A5 5 0 1014 5Z"/>
+  </svg>
 </svg>
