@@ -67,10 +67,13 @@ A Passionate Software Developer from India 🇮🇳
 
 ---
 
-# 🐍 Contribution Snake
+## 🧩 LeetCode Stats
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/sukesh-2006-cse/sukesh-2006-cse/output/github-contribution-grid-snake.svg" alt="Contribution Snake">
+  <a href="https://leetcode.com/u/sukesh-2006/" target="_blank"><img src="assets/leetcode/contest.svg" alt="LeetCode Contest Rating & Profile" /></a>
+</p>
+<p align="center">
+  <a href="https://leetcode.com/u/sukesh-2006/" target="_blank"><img src="assets/leetcode/stats.svg" alt="LeetCode Solved Problems & Submission Heatmap" /></a>
 </p>
 
 ---
