@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  
+  <circle cx="32" cy="32" r="30" fill="#00599C" stroke="rgba(255,255,255,0.14)" stroke-width="2"/>
+  <polygon points="32,12 49,22 49,42 32,52 15,42 15,22" fill="#004482" stroke="#659AD2" stroke-width="1.8"/>
+  <text x="32" y="37" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="16" fill="#FFFFFF">C++</text>
+</svg>

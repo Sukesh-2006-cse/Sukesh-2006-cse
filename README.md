@@ -36,123 +36,123 @@ A Passionate Software Developer from India 🇮🇳
 ### 💻 Languages
 <p align="left">
   <a href="https://isocpp.org/" target="_blank">
-    <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" />
+    <img src="assets/icons/cpp.svg" width="50" height="50" alt="C++" title="C++" />
   </a>
   <a href="https://www.java.com/" target="_blank">
-    <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
+    <img src="assets/icons/java.svg" width="50" height="50" alt="Java" title="Java" />
   </a>
   <a href="https://www.python.org/" target="_blank">
-    <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+    <img src="assets/icons/python.svg" width="50" height="50" alt="Python" title="Python" />
   </a>
   <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank">
-    <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+    <img src="assets/icons/javascript.svg" width="50" height="50" alt="JavaScript" title="JavaScript" />
   </a>
   <a href="https://www.typescriptlang.org/" target="_blank">
-    <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+    <img src="assets/icons/typescript.svg" width="50" height="50" alt="TypeScript" title="TypeScript" />
   </a>
   <a href="https://en.wikipedia.org/wiki/SQL" target="_blank">
-    <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="SQL" />
+    <img src="assets/icons/sql.svg" width="50" height="50" alt="SQL" title="SQL" />
   </a>
   <a href="https://go.dev/" target="_blank">
-    <img src="https://img.shields.io/badge/GoLang-00ADD8?style=for-the-badge&logo=go&logoColor=white" alt="GoLang" />
+    <img src="assets/icons/golang.svg" width="50" height="50" alt="GoLang" title="GoLang" />
   </a>
 </p>
 
 ### 🎨 Frontend & Design
 <p align="left">
   <a href="https://developer.mozilla.org/en-US/docs/Web/HTML" target="_blank">
-    <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML" />
+    <img src="assets/icons/html.svg" width="50" height="50" alt="HTML" title="HTML" />
   </a>
   <a href="https://developer.mozilla.org/en-US/docs/Web/CSS" target="_blank">
-    <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS" />
+    <img src="assets/icons/css.svg" width="50" height="50" alt="CSS" title="CSS" />
   </a>
   <a href="https://react.dev/" target="_blank">
-    <img src="https://img.shields.io/badge/React.js-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React.js" />
+    <img src="assets/icons/react.svg" width="50" height="50" alt="React.js" title="React.js" />
   </a>
   <a href="https://www.figma.com/" target="_blank">
-    <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" alt="Figma" />
+    <img src="assets/icons/figma.svg" width="50" height="50" alt="Figma" title="Figma" />
   </a>
   <a href="https://www.canva.com/" target="_blank">
-    <img src="https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white" alt="Canva" />
+    <img src="assets/icons/canva.svg" width="50" height="50" alt="Canva" title="Canva" />
   </a>
 </p>
 
 ### ⚙️ Backend & Databases
 <p align="left">
   <a href="https://nodejs.org/" target="_blank">
-    <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
+    <img src="assets/icons/nodejs.svg" width="50" height="50" alt="Node.js" title="Node.js" />
   </a>
   <a href="https://expressjs.com/" target="_blank">
-    <img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white" alt="Express.js" />
+    <img src="assets/icons/express.svg" width="50" height="50" alt="Express.js" title="Express.js" />
   </a>
   <a href="https://flask.palletsprojects.com/" target="_blank">
-    <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white" alt="Flask" />
+    <img src="assets/icons/flask.svg" width="50" height="50" alt="Flask" title="Flask" />
   </a>
   <a href="https://fastapi.tiangolo.com/" target="_blank">
-    <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />
+    <img src="assets/icons/fastapi.svg" width="50" height="50" alt="FastAPI" title="FastAPI" />
   </a>
   <a href="https://www.mongodb.com/" target="_blank">
-    <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" />
+    <img src="assets/icons/mongodb.svg" width="50" height="50" alt="MongoDB" title="MongoDB" />
   </a>
   <a href="https://firebase.google.com/" target="_blank">
-    <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" alt="Firebase" />
+    <img src="assets/icons/firebase.svg" width="50" height="50" alt="Firebase" title="Firebase" />
   </a>
 </p>
 
 ### 📊 Data Science & Machine Learning
 <p align="left">
   <a href="https://numpy.org/" target="_blank">
-    <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" />
+    <img src="assets/icons/numpy.svg" width="50" height="50" alt="NumPy" title="NumPy" />
   </a>
   <a href="https://pandas.pydata.org/" target="_blank">
-    <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" />
+    <img src="assets/icons/pandas.svg" width="50" height="50" alt="Pandas" title="Pandas" />
   </a>
   <a href="https://scikit-learn.org/" target="_blank">
-    <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="Scikit-Learn" />
+    <img src="assets/icons/scikit-learn.svg" width="50" height="50" alt="Scikit-Learn" title="Scikit-Learn" />
   </a>
   <a href="https://matplotlib.org/" target="_blank">
-    <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=python&logoColor=white" alt="Matplotlib" />
+    <img src="assets/icons/matplotlib.svg" width="50" height="50" alt="Matplotlib" title="Matplotlib" />
   </a>
   <a href="https://seaborn.pydata.org/" target="_blank">
-    <img src="https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge&logo=python&logoColor=white" alt="Seaborn" />
+    <img src="assets/icons/seaborn.svg" width="50" height="50" alt="Seaborn" title="Seaborn" />
   </a>
   <a href="https://pytorch.org/" target="_blank">
-    <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch" />
+    <img src="assets/icons/pytorch.svg" width="50" height="50" alt="PyTorch" title="PyTorch" />
   </a>
 </p>
 
 ### 🤖 Generative AI & LLMs
 <p align="left">
   <a href="https://www.langchain.com/" target="_blank">
-    <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain" />
+    <img src="assets/icons/langchain.svg" width="50" height="50" alt="LangChain" title="LangChain" />
   </a>
   <a href="https://www.langchain.com/langgraph" target="_blank">
-    <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangGraph" />
+    <img src="assets/icons/langgraph.svg" width="50" height="50" alt="LangGraph" title="LangGraph" />
   </a>
   <a href="https://ollama.com/" target="_blank">
-    <img src="https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white" alt="Ollama" />
+    <img src="assets/icons/ollama.svg" width="50" height="50" alt="Ollama" title="Ollama" />
   </a>
 </p>
 
 ### 🛠️ DevOps, Networking & Tools
 <p align="left">
   <a href="https://www.docker.com/" target="_blank">
-    <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
+    <img src="assets/icons/docker.svg" width="50" height="50" alt="Docker" title="Docker" />
   </a>
   <a href="https://docs.docker.com/compose/" target="_blank">
-    <img src="https://img.shields.io/badge/Docker%20Compose-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker Compose" />
+    <img src="assets/icons/docker-compose.svg" width="50" height="50" alt="Docker Compose" title="Docker Compose" />
   </a>
   <a href="https://www.linux.org/" target="_blank">
-    <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
+    <img src="assets/icons/linux.svg" width="50" height="50" alt="Linux" title="Linux" />
   </a>
   <a href="https://git-scm.com/" target="_blank">
-    <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+    <img src="assets/icons/git.svg" width="50" height="50" alt="Git" title="Git" />
   </a>
   <a href="https://github.com/" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+    <img src="assets/icons/github.svg" width="50" height="50" alt="GitHub" title="GitHub" />
   </a>
   <a href="https://www.wireshark.org/" target="_blank">
-    <img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white" alt="Wireshark" />
+    <img src="assets/icons/wireshark.svg" width="50" height="50" alt="Wireshark" title="Wireshark" />
   </a>
 </p>
 
