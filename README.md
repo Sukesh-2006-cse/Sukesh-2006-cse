@@ -57,6 +57,14 @@
 
 ---
 
+## 🔥 GitHub Streak
+
+<p align="center">
+  <a href="https://github.com/sukesh-2006-cse" target="_blank"><img src="https://streak-stats.demolab.com?user=sukesh-2006-cse&background=0D1117&border=2D2D2D&stroke=30363D&ring=00F59B&fire=00F59B&currStreakNum=C084FC&sideNums=38BDF8&currStreakLabel=00F59B&sideLabels=CBD5E1&dates=64748B&border_radius=12" alt="GitHub Streak Stats" /></a>
+</p>
+
+---
+
 ## 🧩 LeetCode Stats
 
 <p align="center">
