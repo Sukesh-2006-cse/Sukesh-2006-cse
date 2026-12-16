@@ -8,7 +8,7 @@
 
 ---
 
-## 📫 Connect With Me
+## <img src="assets/icons/headings/connect.svg" width="22" height="22" align="absmiddle" alt="" /> Connect With Me
 
 <p align="center">
   <a href="mailto:sukeshm.cse2024@citchennai.net" target="_blank"><img src="https://img.shields.io/badge/Email-sukeshm.cse2024%40citchennai.net-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
@@ -17,7 +17,7 @@
 
 ---
 
-## 🚀 Skills & Tech Stack
+## <img src="assets/icons/headings/skills.svg" width="22" height="22" align="absmiddle" alt="" /> Skills & Tech Stack
 
 <p align="center">
   <a href="https://isocpp.org/" target="_blank"><img src="assets/icons/cpp.svg" width="50" height="50" alt="C++" title="C++" /></a>
@@ -57,7 +57,7 @@
 
 ---
 
-## 🔥 GitHub Streak
+## <img src="assets/icons/headings/streak.svg" width="22" height="22" align="absmiddle" alt="" /> GitHub Streak
 
 <p align="center">
   <a href="https://github.com/sukesh-2006-cse" target="_blank"><img src="https://streak-stats.demolab.com?user=sukesh-2006-cse&background=0D1117&border=2D2D2D&stroke=30363D&ring=00F59B&fire=00F59B&currStreakNum=C084FC&sideNums=38BDF8&currStreakLabel=00F59B&sideLabels=CBD5E1&dates=64748B&border_radius=12" alt="GitHub Streak Stats" /></a>
@@ -65,7 +65,7 @@
 
 ---
 
-## 🧩 LeetCode Stats
+## <img src="assets/icons/headings/leetcode.svg" width="22" height="22" align="absmiddle" alt="" /> LeetCode Stats
 
 <p align="center">
   <a href="https://leetcode.com/u/sukesh-2006/" target="_blank"><img src="assets/leetcode/contest.svg" alt="LeetCode Contest Rating & Profile" /></a>
