@@ -60,9 +60,9 @@
 ## <img src="assets/icons/headings/streak.svg" width="22" height="22" align="absmiddle" alt="" /> GitHub Stats & Streak
 
 <p align="center">
-  <a href="https://github.com/sukesh-2006-cse" target="_blank"><img src="https://github-readme-stats.vercel.app/api?username=sukesh-2006-cse&show_icons=true&bg_color=0D1117&border_color=2D2D2D&title_color=38BDF8&icon_color=00F59B&text_color=CBD5E1&border_radius=12" width="32%" alt="GitHub Stats" /></a>
-  <a href="https://github.com/sukesh-2006-cse" target="_blank"><img src="https://streak-stats.demolab.com?user=sukesh-2006-cse&background=0D1117&border=2D2D2D&stroke=30363D&ring=00F59B&fire=00F59B&currStreakNum=C084FC&sideNums=38BDF8&currStreakLabel=00F59B&sideLabels=CBD5E1&dates=64748B&border_radius=12" width="35%" alt="GitHub Streak Stats" /></a>
-  <a href="https://github.com/sukesh-2006-cse" target="_blank"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sukesh-2006-cse&layout=compact&bg_color=0D1117&border_color=2D2D2D&title_color=38BDF8&text_color=CBD5E1&border_radius=12" width="30%" alt="Top Languages" /></a>
+  <a href="https://github.com/sukesh-2006-cse" target="_blank"><img src="https://github-readme-stats.vercel.app/api?username=sukesh-2006-cse&show_icons=true&bg_color=0D1117&border_color=2D2D2D&title_color=38BDF8&icon_color=00F59B&text_color=CBD5E1&border_radius=12" height="122" alt="GitHub Stats" /></a>
+  <a href="https://github.com/sukesh-2006-cse" target="_blank"><img src="https://streak-stats.demolab.com?user=sukesh-2006-cse&background=0D1117&border=2D2D2D&stroke=30363D&ring=00F59B&fire=00F59B&currStreakNum=C084FC&sideNums=38BDF8&currStreakLabel=00F59B&sideLabels=CBD5E1&dates=64748B&border_radius=12" height="122" alt="GitHub Streak Stats" /></a>
+  <a href="https://github.com/sukesh-2006-cse" target="_blank"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sukesh-2006-cse&layout=compact&bg_color=0D1117&border_color=2D2D2D&title_color=38BDF8&text_color=CBD5E1&border_radius=12" height="122" alt="Top Languages" /></a>
 </p>
 
 ---
