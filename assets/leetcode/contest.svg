@@ -8,7 +8,7 @@
   <rect x="1" y="1" width="838" height="268" rx="14" fill="#1A1A1A" stroke="#2D2D2D" stroke-width="1.5"/>
 
   <!-- Header Metrics -->
-  <text x="28" y="34" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#9CA3AF">Sukesh M (@sukesh-2006) • Rank 31,804</text>
+  <text x="28" y="34" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#9CA3AF">Sukesh M (@sukesh-2006) • Rank 31,822</text>
 
   <text x="28" y="60" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#9CA3AF">Contest Rating</text>
   <text x="28" y="88" font-family="Segoe UI, Arial, sans-serif" font-size="26" font-weight="bold" fill="#FFFFFF">1,862</text>
@@ -17,13 +17,13 @@
   <text x="180" y="88" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="bold" fill="#38BDF8">Knight</text>
 
   <text x="315" y="60" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#9CA3AF">Global Ranking</text>
-  <text x="315" y="86" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="600" fill="#FFFFFF">53,183<tspan font-size="13" fill="#6B7280">/895,773</tspan></text>
+  <text x="315" y="86" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="600" fill="#FFFFFF">53,278<tspan font-size="13" fill="#6B7280">/896,435</tspan></text>
 
   <text x="530" y="60" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#9CA3AF">Attended</text>
   <text x="530" y="86" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="600" fill="#FFFFFF">94</text>
 
   <text x="665" y="60" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#9CA3AF">Top</text>
-  <text x="665" y="88" font-family="Segoe UI, Arial, sans-serif" font-size="24" font-weight="bold" fill="#FFA116">6.08%</text>
+  <text x="665" y="88" font-family="Segoe UI, Arial, sans-serif" font-size="24" font-weight="bold" fill="#FFA116">6.09%</text>
 
   <!-- Contest Rating Graph -->
   <line x1="36" y1="160.1" x2="804" y2="160.1" stroke="#38BDF8" stroke-width="1" stroke-dasharray="4 4" opacity="0.5"/><text x="36" y="156.1" font-family="Segoe UI, Arial, sans-serif" font-size="10" fill="#38BDF8" opacity="0.8">Knight (1850)</text><line x1="36" y1="115.0" x2="804" y2="115.0" stroke="#F59E0B" stroke-width="1" stroke-dasharray="4 4" opacity="0.5"/><text x="36" y="111.0" font-family="Segoe UI, Arial, sans-serif" font-size="10" fill="#F59E0B" opacity="0.8">Guardian (2150)</text>
