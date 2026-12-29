@@ -4,11 +4,11 @@
   <!-- Solved Ring -->
   <g transform="translate(105, 92)">
     <circle cx="0" cy="0" r="52" fill="none" stroke="#2D2D2D" stroke-width="9"/>
-    <circle cx="0" cy="0" r="52" fill="none" stroke="#00B8A3" stroke-width="9" stroke-dasharray="40.3 326.7" transform="rotate(-90)"/>
-    <circle cx="0" cy="0" r="52" fill="none" stroke="#FFC01E" stroke-width="9" stroke-dasharray="39.0 326.7" stroke-dashoffset="-40.3" transform="rotate(-90)"/>
+    <circle cx="0" cy="0" r="52" fill="none" stroke="#00B8A3" stroke-width="9" stroke-dasharray="40.2 326.7" transform="rotate(-90)"/>
+    <circle cx="0" cy="0" r="52" fill="none" stroke="#FFC01E" stroke-width="9" stroke-dasharray="39.0 326.7" stroke-dashoffset="-40.2" transform="rotate(-90)"/>
     <circle cx="0" cy="0" r="52" fill="none" stroke="#FF375F" stroke-width="9" stroke-dasharray="3.0 326.7" stroke-dashoffset="-79.2" transform="rotate(-90)"/>
     <text x="0" y="-2" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="bold" fill="#FFFFFF">1046</text>
-    <text x="0" y="15" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#9CA3AF">/ 4156 Solved</text>
+    <text x="0" y="15" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#9CA3AF">/ 4157 Solved</text>
   </g>
 
   <!-- Difficulty Bars -->
@@ -24,7 +24,7 @@
     <rect x="0" y="59" width="48.0" height="7" rx="3.5" fill="#FFC01E"/>
 
     <text x="0" y="90" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="600" fill="#FF375F">Hard</text>
-    <text x="210" y="90" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#E5E7EB">38 <tspan fill="#6B7280">/ 1005</tspan></text>
+    <text x="210" y="90" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#E5E7EB">38 <tspan fill="#6B7280">/ 1006</tspan></text>
     <rect x="0" y="97" width="210" height="7" rx="3.5" fill="#2D2D2D"/>
     <rect x="0" y="97" width="7.9" height="7" rx="3.5" fill="#FF375F"/>
   </g>
